@@ -4,10 +4,9 @@ Contact me at: reyaanshsinha4@gmail.com
 
 Website At : https://reyaanshs.com
 ## About me
-I am Reyaansh Sinha, a 10(soon 11)-year-old Indian Programmer aiming to create amazing projects and products for various purposes. 
+I am Reyaansh Sinha, a 11-year-old Indian Programmer aiming to create amazing projects and products for various purposes. 
 
-I am currently working on **Splice** A Custom programming language
-
+I am currently working on a new org called **Tangible Research**, a company oriented for AI.
 ## Programming Languages
 
 ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
