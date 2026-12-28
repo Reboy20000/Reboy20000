@@ -39,7 +39,8 @@ I am currently working on a new org called **Tangible Research**, a company orie
 ![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91.svg?style=for-the-badge&logo=visual-studio&logoColor=white)
 ![Xcode](https://img.shields.io/badge/Xcode-007ACC?style=for-the-badge&logo=Xcode&logoColor=white)
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Reboy20000&show_icons=true&theme=radical&rank_icon=github)
+[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=Reboy20000)](https://github.com/stats-organization/github-stats-extended)
+
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Reboy20000&layout=compact&theme=radical)
 
 
